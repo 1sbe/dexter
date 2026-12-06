@@ -32,8 +32,9 @@ but this project has not verified that they reproduce this exact image.
 
 The guest has 64 MiB of RAM, no MMU, no persistent disk, and no guest
 networking or port forwarding. Stopping or refreshing discards its state. The
-console is line-oriented rather than a full terminal. The kernel and emulator
-are incomplete and must not be used to isolate untrusted workloads.
+console is line-oriented rather than a full terminal; ANSI text colors and
+styles are rendered, but cursor-control sequences are not. The kernel and
+emulator are incomplete and must not be used to isolate untrusted workloads.
 
 ## Bare-metal programs
 
